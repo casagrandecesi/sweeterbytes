@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <PreferenceCategory android:title="@string/monitored_categories">
+        <CheckBoxPreference
+            android:key="monitor_scam"
+            android:title="@string/monitor_scam"
+            android:defaultValue="true" />
+
+        <CheckBoxPreference
+            android:key="monitor_cyberbullying"
+            android:title="@string/monitor_cyberbullying"
+            android:defaultValue="true" />
+
+        <CheckBoxPreference
+            android:key="monitor_hate_speech"
+            android:title="@string/monitor_hatespeech"
+            android:defaultValue="false" />
+
+        <CheckBoxPreference
+            android:key="monitor_spam"
+            android:title="@string/monitor_best_practices"
+            android:defaultValue="false" />
+    </PreferenceCategory>
+
+    <PreferenceCategory android:title="@string/general_settings">
+        <ListPreference
+            android:key="app_language"
+            android:title="@string/language"
+            android:summary="@string/choose_lang"
+            android:defaultValue="it"
+            android:entries="@array/language_options"
+            android:entryValues="@array/language_values" />
+
+        <CheckBoxPreference
+            android:key="voice_alert"
+            android:title="@string/vocal_alerts"
+            android:defaultValue="true" />
+    </PreferenceCategory>
+
+</PreferenceScreen>

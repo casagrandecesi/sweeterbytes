@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="language_options">
+        <item>Italian</item>
+        <item>English</item>
+    </string-array>
+
+    <string-array name="language_values">
+        <item>it</item>
+        <item>en</item>
+    </string-array>
+
+    <string name="app_name">Sweeterbytes Voice</string>
+    <string name="app_name_and_version">Sweeterbytes Voice 0.9</string>
+    <string name="recognize_microphone">Start voice recognition</string>
+    <string name="stop_microphone">Stop voice recognition</string>
+    <string name="preparing">Preparing voice recognition…\n</string>
+    <string name="ready">Ready\n</string>
+    <string name="failed">Unable to start voice recognition %s\n</string>
+    <string name="starting">Starting\n</string>
+    <string name="say_something">Say something\n</string>
+    <string name="im_ready">I\'m ready...</string>
+    <string name="im_listening">I\'m listening...</string>
+    <string name="keep_calm">Keep calm...</string>
+    <string name="keep_calm_dont_react">Keep calm, don\'t react when provoked.</string>
+    <string name="possible_scam">It could be a scam!</string>
+    <string name="scam_extended">Be careful, it could be a scam. Avoid mentioning any sensitive data!</string>
+    <string name="failed_model_unpack">Failed to unpack model</string>
+    <string name="sweeterbytes_protects_you">Sweeterbytes protects you while you talk.</string>
+    <string name="monitor_scam">Scam monitoring</string>
+    <string name="monitor_cyberbullying">Cyberbullying monitoring</string>
+    <string name="monitor_hatespeech">Hate speech monitoring</string>
+    <string name="monitor_spam">Spam monitoring</string>
+    <string name="choose_lang">App and messages language</string>
+    <string name="vocal_alerts">Voice alerts</string>
+    <string name="home">Home</string>
+    <string name="settings">Settings</string>
+    <string name="about">About</string>
+    <string name="general_settings">General settings</string>
+    <string name="monitored_categories">Monitored categories</string>
+    <string name="language">Language</string>
+    <string name="loading">Loading…</string>
+    <string name="monitor_best_practices">Best practices monitoring</string>
+</resources>

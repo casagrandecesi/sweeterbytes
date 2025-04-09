@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="20dp">
+
+    <TextView
+        android:id="@+id/tv_permissions_title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/abilita_i_permessi_richiesti"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:textAlignment="center"
+        android:layout_marginBottom="10dp" />
+
+    <TextView
+        android:id="@+id/tv_permissions_description"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/per_poter_funzionare_correttamente_l_app_necessita_di_alcuni_permessi_ti_guideremo_attraverso_il_processo"
+        android:textSize="16sp"
+        android:textAlignment="center"
+        android:layout_marginBottom="20dp" />
+
+    <Button
+        android:id="@+id/btn_grant_permissions"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/concedi_permessi"
+        android:padding="10dp" />
+
+</LinearLayout>

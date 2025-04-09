@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="24dp">
+
+    <!-- Logo -->
+    <ImageView
+        android:layout_width="320dp"
+        android:layout_height="320dp"
+        android:src="@drawable/logo_app"
+        android:contentDescription="Application logo"
+        android:layout_marginBottom="16dp"/>
+
+    <!-- Nome e versione dell'app -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/app_name_and_version"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:textColor="@color/black"
+        android:layout_marginBottom="8dp"/>
+
+    <!-- Descrizione dell'app -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/sweeterbytes_protects_you"
+        android:textSize="16sp"
+        android:textColor="@color/black"
+        android:gravity="center"
+        android:paddingHorizontal="16dp"
+        android:layout_marginBottom="16dp"/>
+
+    <!-- Collegamento a Sweeterbytes -->
+    <TextView
+        android:id="@+id/tv_website_link"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="www.sweeterbytes.eu"
+        android:textSize="16sp"
+        android:textColor="@color/orange"
+        android:gravity="center"
+        android:autoLink="web"
+        android:padding="8dp"
+        android:layout_marginTop="8dp"
+        android:clickable="true"
+        android:focusable="true"
+        android:onClick="openWebsite"/>
+</LinearLayout>

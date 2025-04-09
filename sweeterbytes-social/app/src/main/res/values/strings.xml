@@ -1,0 +1,70 @@
+<resources>
+    <string-array name="language_options">
+        <item>Italiano</item>
+        <item>English</item>
+    </string-array>
+
+    <string-array name="language_values">
+        <item>it</item>
+        <item>en</item>
+    </string-array>
+
+    <string name="app_name">Sweeterbytes Social</string>
+    <string name="app_name_and_version">Sweeterbytes Social 0.9</string>
+    <string name="attiva_accesso_notifiche">Attiva accesso notifiche</string>
+    <string name="benvenuto_in_myapp_ti_guideremo_nelle_impostazioni_necessarie">Benvenuto in Sweeterbytes Social! Ti guideremo nelle impostazioni necessarie.</string>
+    <string name="avanti">Avanti</string>
+    <string name="seconda_parte">seconda parte!!!</string>
+    <string name="abilita_i_permessi_richiesti">Abilita i permessi richiesti</string>
+    <string name="per_poter_funzionare_correttamente_l_app_necessita_di_alcuni_permessi_ti_guideremo_attraverso_il_processo">Per poter funzionare correttamente, l\'app necessita di alcuni permessi. Ti guideremo attraverso il processo.</string>
+    <string name="concedi_permessi">Concedi permessi</string>
+    <string name="terza_parte">Terza parte!</string>
+    <string name="per_ricevere_notifiche_concedi_l_autorizzazione_di_notifica">Per ricevere notifiche, concedi l\'autorizzazione di notifica.</string>
+    <string name="consenti_notifiche">Consenti notifiche</string>
+    <string name="per_analizzare_le_notifiche_concedi_l_accesso_nelle_impostazioni">Per analizzare le notifiche, concedi l’accesso nelle impostazioni.</string>
+    <string name="apri_impostazioni">Apri impostazioni</string>
+    <string name="per_funzionare_sempre_in_background_concedi_il_permesso_di_esecuzione_illimitata">Per far funzionare l\'app in background correttamente, concedi il permesso di esecuzione illimitata.</string>
+    <string name="abilita_esecuzione_in_background">Abilita esecuzione in background</string>
+    <string name="welcome_to_sweeterbytes">Benvenuto/a in Sweeterbytes!</string>
+    <string name="possible_scam">Possibile truffa rilevata!</string>
+    <string name="touch_to_know_more">Tocca per saperne di più</string>
+    <string name="possible_cyberbullying">Potenziale cyberbullismo!</string>
+    <string name="notification_warning">Notifiche di avviso per scam e cyberbullismo</string>
+    <string name="notification_service_running">Servizio di analisi notifiche in esecuzione</string>
+    <string name="monitoring_notifications_in_the_background">Monitora le notifiche in background</string>
+    <string name="active">ATTIVO</string>
+    <string name="stopped">SPENTO</string>
+    <string name="sweeterbytes_helps_you">Sweeterbytes ti aiuta a proteggerti da truffe e cyberbullismo analizzando le notifiche in tempo reale.</string>
+    <string name="service_is">Il servizio è</string>
+    <string name="start_service">Avvia servizio</string>
+    <string name="warning_summary">Riepilogo avvisi</string>
+    <string name="scam">Scam</string>
+    <string name="cyberbullying">Cyberbullismo</string>
+    <string name="hate_speech">Discorsi d\'odio (Hate Speech)</string>
+    <string name="spam">Spam</string>
+    <string name="home">Home</string>
+    <string name="settings">Impostazioni</string>
+    <string name="about">Informazioni su...</string>
+    <string name="scam_monitoring">Monitoraggio Scam</string>
+    <string name="cyberbullying_monitoring">Monitoraggio Cyberbullismo</string>
+    <string name="hate_speech_monitoring">Monitoraggio Hate Speech</string>
+    <string name="spam_monitoring">Monitoraggio Spam</string>
+    <string name="general_settings">Impostazioni Generali</string>
+    <string name="monitored_categories">Categorie da monitorare</string>
+    <string name="choose_lang">Scegli la lingua dell\'app e di analisi dei messaggi</string>
+    <string name="language">Lingua</string>
+    <string name="best_practice">Buona pratica (Best practice)</string>
+    <string name="possible_hate_speech">Possibile discorso d\'odio (hate speech) rilevato!</string>
+    <string name="possible_best_practice">Potenziale buona pratica (best practice) rilevata.</string>
+    <string name="sweeterbytes_warning">⚠️ Avviso di Sweeterbytes</string>
+    <string name="i_understand">OK, ho capito</string>
+    <string name="title">Titolo</string>
+    <string name="message">Messaggio</string>
+    <string name="tips">Consigli</string>
+    <string name="warning_scam">Abbiamo rilevato un messaggio sospetto che potrebbe essere un tentativo di truffa.</string>
+    <string name="warning_cyberbullying">Attenzione, potrebbe trattarsi di cyberbullismo.</string>
+    <string name="warning_hate_speech">Attenzione, potrebbe trattarsi di un discorso d\'odio (hate speech).</string>
+    <string name="warning_best_practice">Probabilmente c\'è qualcosa da migliorare...</string>
+    <string name="best_practice_short">Best practice</string>
+    <string name="best_practices_monitoring">Monitoraggio Best Practice</string>
+</resources>

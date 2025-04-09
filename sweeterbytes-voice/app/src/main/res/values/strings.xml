@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="language_options">
+        <item>Italiano</item>
+        <item>Inglese</item>
+    </string-array>
+
+    <string-array name="language_values">
+        <item>it</item>
+        <item>en</item>
+    </string-array>
+
+    <string name="app_name">Sweeterbytes Voice</string>
+    <string name="app_name_and_version">Sweeterbytes Voice 0.9</string>
+    <string name="recognize_microphone">Avvia il riconoscimento vocale</string>
+    <string name="stop_microphone">Ferma il riconoscimento vocale</string>
+    <string name="preparing">Sto preparando il riconoscimento vocale…\n</string>
+    <string name="ready">Pronto\n</string>
+    <string name="failed">Impossibile avviare il riconoscimento vocale %s\n</string>
+    <string name="starting">Avvio\n</string>
+    <string name="say_something">Dommi qualcosa\n</string>
+    <string name="im_ready">Sono pronto...</string>
+    <string name="im_listening">Sto ascoltando...</string>
+    <string name="keep_calm">Mantieni la calma...</string>
+    <string name="keep_calm_dont_react">Mantieni la calma. Non reagire alle provocazioni.</string>
+    <string name="possible_scam">Possibile truffa!</string>
+    <string name="scam_extended">Attenzione. Potrebbe essere un tentativo di truffa. Evita di fornire dati sensibili.</string>
+    <string name="failed_model_unpack">Errore nell\'estrazione del modello</string>
+    <string name="sweeterbytes_protects_you">Sweeterbytes ti protegge durante le tue comunicazioni vocali.</string>
+    <string name="monitor_scam">Monitoraggio Scam</string>
+    <string name="monitor_cyberbullying">Monitoraggio Cyberbullismo</string>
+    <string name="monitor_hatespeech">Monitoraggio Hate Speech</string>
+    <string name="monitor_spam">Monitoraggio Spam</string>
+    <string name="choose_lang">Scegli la lingua dell\'app e di analisi dei messaggi</string>
+    <string name="vocal_alerts">Avvisi vocali</string>
+    <string name="home">Home</string>
+    <string name="settings">Impostazioni</string>
+    <string name="about">Informazioni su...</string>
+    <string name="general_settings">Impostazioni Generali</string>
+    <string name="monitored_categories">Categorie da monitorare</string>
+    <string name="language">Lingua</string>
+    <string name="loading">Caricamento in corso…</string>
+    <string name="monitor_best_practices">Monitoraggio Best Practice</string>
+
+</resources>

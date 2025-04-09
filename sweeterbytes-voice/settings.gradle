@@ -1,0 +1,3 @@
+include ':models', ':app', ':sweeterbytes_core'
+project(':sweeterbytes_core').projectDir = new File(rootDir, '../sweeterbytes-core')
+rootProject.name = "Sweeterbytes Voice"
